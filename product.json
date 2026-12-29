@@ -1,0 +1,126 @@
+{
+  "name": "SubtitleForge",
+  "shortName": "SubForge",
+  "tagline": "Local-first video subtitle editor",
+  "description": "Generate and edit subtitles for your videos, entirely in your browser. SubtitleForge turns the audio track of a video into editable subtitles with timecodes, then lets you export SRT/VTT or burn them into the video. Local-first: the audio never leaves your device, the speech recogniser runs in your browser, and the app works offline. No servers, no accounts, no telemetry. Pro is a one-time $49.",
+  "theme": "#7c3aed",
+  "category": "Video & Photo",
+  "price": 49,
+  "currency": "USD",
+  "platforms": [
+    "PWA",
+    "Microsoft Store"
+  ],
+  "iconShape": "subtitle",
+  "free": {
+    "text": "Import a video, generate subtitles up to 3 minutes per run, edit cues on the timeline, style them, and export up to 60 seconds of SRT/VTT",
+    "aiLimit": "3-minute per-run recognition; 60-second export"
+  },
+  "pro": {
+    "text": "Unlimited recognition length, unlimited subtitle export, burn subtitles into the video, and five or more subtitle style packs",
+    "price": "$49 once"
+  },
+  "features": [
+    "Import a video by dragging it in or choosing a file — the audio is decoded locally, never uploaded",
+    "Generate subtitles with timecodes using a local speech recogniser (Whisper via WebAssembly) with a clear download and progress indicator",
+    "Edit cues on a timeline: change text, adjust start/end times, split and merge cues",
+    "Style subtitles with font, size, colour, outline, and position presets",
+    "Export SRT or VTT subtitle files with correct millisecond timecodes",
+    "Burn subtitles into the video as a new WebM/MP4 file (Pro)",
+    "Five or more subtitle style packs (Pro)",
+    "Unlimited recognition length and unlimited exports (Pro)",
+    "All data and processing stay on your device (IndexedDB, offline first)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    {
+      "label": "Recognition",
+      "value": "Local Whisper (WebAssembly) runs in your browser; the model downloads once, then the app works offline"
+    },
+    {
+      "label": "Timeline",
+      "value": "SubtitleForge edits subtitles on a video timeline with timecodes — it is a subtitle editor, not a meeting voice-to-text transcriber"
+    },
+    {
+      "label": "Privacy",
+      "value": "No servers, no accounts, no telemetry; the audio and video never leave your device"
+    },
+    {
+      "label": "Price",
+      "value": "$49 one-time (Pro); Free tier with 3-minute per-run recognition and 60-second export"
+    },
+    {
+      "label": "Accuracy",
+      "value": "Recognition accuracy varies with audio quality, accents, and background noise — it is not a guarantee of 100% accuracy"
+    }
+  ],
+  "comparison": {
+    "title": "SubtitleForge vs subscription video tools",
+    "headers": [
+      "SubtitleForge",
+      "Subscription tools"
+    ],
+    "rows": [
+      [
+        "$49 once",
+        "$24+/month"
+      ],
+      [
+        "100% on-device",
+        "Cloud upload required"
+      ],
+      [
+        "Local Whisper, no upload",
+        "Cloud transcription per minute"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Does SubtitleForge upload my video?",
+      "a": "No. The video and its audio are decoded on your device. The speech recogniser (Whisper) runs in your browser via WebAssembly. Nothing is uploaded to us or to any cloud service."
+    },
+    {
+      "q": "How does the speech recogniser work?",
+      "a": "SubtitleForge loads a Whisper model once, in your browser, from a public model repository, then runs it locally. The model is cached on your device, so after the first download the app works offline. The download size depends on the model you choose."
+    },
+    {
+      "q": "Is this a voice-to-text transcriber?",
+      "a": "SubtitleForge is a subtitle editor for video. It turns the audio track of a video into editable, timecoded subtitles on that video's timeline. It is not a meeting transcription or voice-memo-to-text tool."
+    },
+    {
+      "q": "What subtitle formats can I export?",
+      "a": "SRT and VTT, with correct millisecond timecodes. The free tier exports up to 60 seconds; Pro removes the limit."
+    },
+    {
+      "q": "Can I burn subtitles into the video?",
+      "a": "Yes, with Pro. SubtitleForge renders your styled subtitles onto the video frames with Canvas and encodes the result in your browser (WebM, or MP4 where your browser supports it)."
+    },
+    {
+      "q": "Is there a free version?",
+      "a": "Yes — import a video, generate subtitles up to 3 minutes per run, edit cues, style them, and export up to 60 seconds of SRT/VTT. Pro is a one-time payment that unlocks unlimited recognition and export, subtitle burn-in, and five or more style packs."
+    },
+    {
+      "q": "How much is Pro?",
+      "a": "$49 one-time, no subscription."
+    }
+  ],
+  "differentiator": "One-time price + a fully on-device subtitle editor with no per-minute cloud transcription fees.",
+  "keywords": [
+    "subtitle editor",
+    "video subtitles",
+    "subtitle generator",
+    "srt export",
+    "vtt export",
+    "burn subtitles",
+    "video captions",
+    "local",
+    "offline",
+    "privacy",
+    "whisper"
+  ],
+  "jsonldType": "SoftwareApplication",
+  "social": "SubtitleForge: local-first video subtitle editor, $49 once.",
+  "ai": "",
+  "crossLinks": []
+}
