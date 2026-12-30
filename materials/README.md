@@ -1,6 +1,6 @@
-# SubtitleForge
+# SubtitleForgeLy
 > Local-first video subtitle editor
-Generate and edit subtitles for your videos, entirely in your browser. SubtitleForge turns the audio track of a video into editable subtitles with timecodes, then lets you export SRT/VTT or burn them into the video. Local-first: the audio never leaves your device, the speech recogniser runs in your browser, and the app works offline. No servers, no accounts, no telemetry. Pro is a one-time $49.
+Generate and edit subtitles for your videos, entirely in your browser. SubtitleForgeLy turns the audio track of a video into editable subtitles with timecodes, then lets you export SRT/VTT or burn them into the video. Local-first: the audio never leaves your device, the speech recogniser runs in your browser, and the app works offline. No servers, no accounts, no telemetry. Pro is a one-time $49.
 ## Features
 - Import a video by dragging it in or choosing a file — the audio is decoded locally, never uploaded
 - Generate subtitles with timecodes using a local speech recogniser (Whisper via WebAssembly) with a clear download and progress indicator

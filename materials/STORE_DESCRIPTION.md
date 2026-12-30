@@ -1,8 +1,8 @@
-# SubtitleForge — Store Description
+# SubtitleForgeLy — Store Description
 
 ## Short title
 
-SubtitleForge — Local-first video subtitle editor
+SubtitleForgeLy — Local-first video subtitle editor
 
 ## Short description
 
@@ -10,7 +10,7 @@ Generate, edit, style, and export subtitles for your videos — entirely in your
 
 ## Full description
 
-SubtitleForge turns the audio track of a video into editable, timecoded subtitles and lets you export SRT/VTT or burn them into the video. Everything runs on your device: the audio is decoded locally, a Whisper recogniser (WebAssembly) runs in your browser, and the app works offline after the model is downloaded once. No servers, no accounts, no telemetry.
+SubtitleForgeLy turns the audio track of a video into editable, timecoded subtitles and lets you export SRT/VTT or burn them into the video. Everything runs on your device: the audio is decoded locally, a Whisper recogniser (WebAssembly) runs in your browser, and the app works offline after the model is downloaded once. No servers, no accounts, no telemetry.
 
 ### Free tier
 
@@ -26,15 +26,15 @@ SubtitleForge turns the audio track of a video into editable, timecoded subtitle
 - Burn subtitles into the video as a new WebM or MP4 file.
 - Five or more subtitle style packs.
 
-### What SubtitleForge is (and is not)
+### What SubtitleForgeLy is (and is not)
 
-SubtitleForge is a subtitle editor for video. It edits subtitles on a video timeline with timecodes. It is not a meeting voice-to-text transcriber, a podcast editor, or a voice-memo tool.
+SubtitleForgeLy is a subtitle editor for video. It edits subtitles on a video timeline with timecodes. It is not a meeting voice-to-text transcriber, a podcast editor, or a voice-memo tool.
 
-Recognition accuracy varies with audio quality, accents, and background noise. SubtitleForge gives you a starting point you can correct on the timeline — it does not claim 100% accurate transcription.
+Recognition accuracy varies with audio quality, accents, and background noise. SubtitleForgeLy gives you a starting point you can correct on the timeline — it does not claim 100% accurate transcription.
 
 ### Privacy and data
 
-SubtitleForge processes your video on your device. It does not run a server and does not store your video or audio anywhere. The license check for Pro goes through our license service, and the one-time payment goes through our payment provider (Paddle). See the in-app About page and the privacy policy for details.
+SubtitleForgeLy processes your video on your device. It does not run a server and does not store your video or audio anywhere. The license check for Pro goes through our license service, and the one-time payment goes through our payment provider (Paddle). See the in-app About page and the privacy policy for details.
 
 ### About the download
 
