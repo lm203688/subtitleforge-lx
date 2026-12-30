@@ -1,8 +1,8 @@
 {
-  "name": "SubtitleForge",
-  "shortName": "SubForge",
+  "name": "SubtitleForgeLy",
+  "shortName": "SubForgeLy",
   "tagline": "Local-first video subtitle editor",
-  "description": "Generate and edit subtitles for your videos, entirely in your browser. SubtitleForge turns the audio track of a video into editable subtitles with timecodes, then lets you export SRT/VTT or burn them into the video. Local-first: the audio never leaves your device, the speech recogniser runs in your browser, and the app works offline. No servers, no accounts, no telemetry. Pro is a one-time $49.",
+  "description": "Generate and edit subtitles for your videos, entirely in your browser. SubtitleForgeLy turns the audio track of a video into editable subtitles with timecodes, then lets you export SRT/VTT or burn them into the video. Local-first: the audio never leaves your device, the speech recogniser runs in your browser, and the app works offline. No servers, no accounts, no telemetry. Pro is a one-time $49.",
   "theme": "#7c3aed",
   "category": "Video & Photo",
   "price": 49,
@@ -39,7 +39,7 @@
     },
     {
       "label": "Timeline",
-      "value": "SubtitleForge edits subtitles on a video timeline with timecodes — it is a subtitle editor, not a meeting voice-to-text transcriber"
+      "value": "SubtitleForgeLy edits subtitles on a video timeline with timecodes — it is a subtitle editor, not a meeting voice-to-text transcriber"
     },
     {
       "label": "Privacy",
@@ -55,9 +55,9 @@
     }
   ],
   "comparison": {
-    "title": "SubtitleForge vs subscription video tools",
+    "title": "SubtitleForgeLy vs subscription video tools",
     "headers": [
-      "SubtitleForge",
+      "SubtitleForgeLy",
       "Subscription tools"
     ],
     "rows": [
@@ -77,16 +77,16 @@
   },
   "faq": [
     {
-      "q": "Does SubtitleForge upload my video?",
+      "q": "Does SubtitleForgeLy upload my video?",
       "a": "No. The video and its audio are decoded on your device. The speech recogniser (Whisper) runs in your browser via WebAssembly. Nothing is uploaded to us or to any cloud service."
     },
     {
       "q": "How does the speech recogniser work?",
-      "a": "SubtitleForge loads a Whisper model once, in your browser, from a public model repository, then runs it locally. The model is cached on your device, so after the first download the app works offline. The download size depends on the model you choose."
+      "a": "SubtitleForgeLy loads a Whisper model once, in your browser, from a public model repository, then runs it locally. The model is cached on your device, so after the first download the app works offline. The download size depends on the model you choose."
     },
     {
       "q": "Is this a voice-to-text transcriber?",
-      "a": "SubtitleForge is a subtitle editor for video. It turns the audio track of a video into editable, timecoded subtitles on that video's timeline. It is not a meeting transcription or voice-memo-to-text tool."
+      "a": "SubtitleForgeLy is a subtitle editor for video. It turns the audio track of a video into editable, timecoded subtitles on that video's timeline. It is not a meeting transcription or voice-memo-to-text tool."
     },
     {
       "q": "What subtitle formats can I export?",
@@ -94,7 +94,7 @@
     },
     {
       "q": "Can I burn subtitles into the video?",
-      "a": "Yes, with Pro. SubtitleForge renders your styled subtitles onto the video frames with Canvas and encodes the result in your browser (WebM, or MP4 where your browser supports it)."
+      "a": "Yes, with Pro. SubtitleForgeLy renders your styled subtitles onto the video frames with Canvas and encodes the result in your browser (WebM, or MP4 where your browser supports it)."
     },
     {
       "q": "Is there a free version?",
@@ -120,7 +120,7 @@
     "whisper"
   ],
   "jsonldType": "SoftwareApplication",
-  "social": "SubtitleForge: local-first video subtitle editor, $49 once.",
+  "social": "SubtitleForgeLy: local-first video subtitle editor, $49 once.",
   "ai": "",
   "crossLinks": []
 }
