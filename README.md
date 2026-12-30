@@ -1,4 +1,4 @@
-# SubtitleForge
+# SubtitleForgeLy
 
 A local-first video subtitle editor PWA. Import a video, generate editable subtitles with timecodes from its audio track using a local Whisper recogniser (WebAssembly), edit the cues on a timeline, style them, and export SRT/VTT or burn them into the video.
 
@@ -9,7 +9,7 @@ Everything runs in your browser. The video and audio never leave your device. No
 
 ## Recogniser
 
-SubtitleForge runs [Whisper](https://github.com/openai/whisper) via [transformers.js](https://github.com/huggingface/transformers.js) (WebAssembly) in your browser. The library loads from a CDN; the model downloads once from a public model repository and is then cached on your device, so the app works offline after the first download.
+SubtitleForgeLy runs [Whisper](https://github.com/openai/whisper) via [transformers.js](https://github.com/huggingface/transformers.js) (WebAssembly) in your browser. The library loads from a CDN; the model downloads once from a public model repository and is then cached on your device, so the app works offline after the first download.
 
 The default model is Tiny (fastest, ~39 MB). Base (~74 MB) is a balanced option and Small (~244 MB) gives better accuracy. Recognition accuracy varies with audio quality, accents, and background noise — it is not a guarantee of 100% accuracy.
 
