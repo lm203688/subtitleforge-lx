@@ -1,4 +1,4 @@
-/* SubtitleForge business module — local-first video subtitle editor.
+/* SubtitleForgeLy business module — local-first video subtitle editor.
    Import a video, generate editable subtitles with timecodes from its audio track
    using a local Whisper recogniser (WebAssembly), edit cues on a timeline, style them,
    and export SRT/VTT or burn them into the video. Everything runs in your browser;
@@ -8,7 +8,7 @@ export const MODULE = {
   title: 'Subtitle Editor',
   order: 40,
   async init(ctx) {
-    const api = makeSubtitleForge(ctx);
+    const api = makeSubtitleForgeLy(ctx);
     ctx.sub = api;
     return api;
   },
@@ -201,7 +201,7 @@ async function burnIn(videoEl, cues, style, onProgress) {
 
 /* ------------------------------------------------------------------ */
 /* API. ctx.db is the generic IndexedDB CRUD factory.                  */
-function makeSubtitleForge(ctx) {
+function makeSubtitleForgeLy(ctx) {
   const cfg = (ctx.config && ctx.config.subtitleforge) || {};
   const models = cfg.models || {};
   const api = {
