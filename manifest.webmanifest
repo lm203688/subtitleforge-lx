@@ -1,6 +1,6 @@
 {
-  "name": "SubtitleForge",
-  "short_name": "SubForge",
+  "name": "SubtitleForgeLy",
+  "short_name": "SubForgeLy",
   "description": "Local-first video subtitle editor. Generate, edit, style, and burn subtitles into video. Free tier; Pro is a one-time payment.",
   "start_url": "./index.html",
   "display": "standalone",
