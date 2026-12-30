@@ -1,4 +1,4 @@
-# SubtitleForge — Privacy Policy
+# SubtitleForgeLy — Privacy Policy
 All data you enter is stored locally on your device. We do not run servers, do not create accounts, and do not collect telemetry.
 Your video and audio are processed on your device and never uploaded. Exported files leave your device only when you choose to download them.
 
